@@ -1,3 +1,17 @@
+### Week 11 — Nov 29
+
+**Main user story:** As a ___, I want ___ so that ___.
+**Live page:** https://lindseylewis1.github.io/f26-nyu-project-lewis-lindsey/
+
+**Punch list results**
+- Must-ship items finished: Filter list is now corrected
+- Items I cut, and why: I decided not to cut, but rename the action html into an Explore Schools page to allow users to filtr and search schools
+
+**What my user test showed:** What did your tester struggle with, and what did you change because of it? My tester struggles with the navigation menu. I cut the Admissions page since it didn't lead anywhere and rename the schools page to Explore Schools
+**What changed since my Week 4 mockup, and why (if anything):** The filters and feature page changed a but because I really enjoy how the filters display the schools rather than just being a full filter page without seeing any results.
+**The hardest problem this semester, and how I solved it:** One of the hardest problems for me was actually the css and getting everything into the right place. It took practice to be able to identify where things were, what container they were in, and why the layout wasn't working the way I wanted it to.
+**What I'd build next if I had more time:** I would build out a more robust admissions page. The goal of the design was to allow student sto learn more about the admission requirements of each school. But right now, this is very much an information gathering site. Not one to plan for admissions.
+**AI use:** I used AI to assist in identofying errors with my CSS, javascript, and HTML to fix my filters page and ourvall layout of my feature page. All design choices were my own.
 ### Week 11 — In-Class Assignment
 PUNCH LIST
 
