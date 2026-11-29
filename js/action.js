@@ -202,3 +202,32 @@ document.addEventListener("DOMContentLoaded", () => {
     renderSchools(schools);
 
 });
+// Search Bar Function//
+
+const searchInput = document.getElementById("school-search");
+
+searchInput.addEventListener("input", function () {
+
+    // Get what the user types
+    const searchTerm = searchInput.value.toLowerCase().trim();
+
+    // Search through the schools array
+    const searchResults = schools.filter(function (school) {
+
+        return (
+            school.name.toLowerCase().includes(searchTerm) ||
+            school.description.toLowerCase().includes(searchTerm) ||
+            school.deliveryModes.some(mode =>
+                mode.toLowerCase().includes(searchTerm)
+            ) ||
+            school.degreeLevels.some(degree =>
+                degree.toLowerCase().includes(searchTerm)
+            )
+        );
+
+    });
+
+    // Display matching schools
+    renderSchools(searchResults);
+
+});
