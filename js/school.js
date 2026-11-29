@@ -4,7 +4,7 @@ const schools = [
     name: "NYU SPS",
     description: "School of Professional Studies",
     image: "images/images/sps.jpg",
-    link: "https://www.sps.nyu.edu/",
+    link: "feature.html",
     deliveryModes: ["In-person", "Online", "Hybrid"],
     housing: false,
     degreeLevels: ["Masters"],

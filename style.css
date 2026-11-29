@@ -132,7 +132,7 @@ main {
     margin: 0 auto;
 }
 .school {
-     border: 1px solid #ddd;
+    border: 1px solid #ddd;
     padding: 20px;
     border-radius: 8px;
     box-sizing: border-box;
@@ -159,12 +159,34 @@ main {
     background-color: #2CA7AD;
 }
 
-.sps-card {
-    width: 90%;
-    height: 275px;
-    object-fit: cover;
-    display: block; 
+.school-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
 }
+
+.sps-description {
+    display: block;
+    width: 100%;
+}
+
+.sps-card {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.sps-card img {
+    display: block;
+    width: 20%;
+    height: 275px;
+}
+
+
 
 /* feature 2: two columns, to display favorites in a smaller list than the hero. */
 
