@@ -195,7 +195,8 @@ main {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
     gap: 12px;
-    width: 50%;
+    width: 60%;
+    height: 275px
     margin-top: 20px;
     box-sizing: border-box;
 }
